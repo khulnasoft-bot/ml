@@ -120,7 +120,7 @@ luigi==3.6.0
 lxml==4.6.3
 Markdown==3.3.4
 MarkupSafe==2.0.0
-marshmallow==3.11.1
+marshmallow==3.26.2
 matplotlib==3.4.2
 memory_profiler==0.58.0
 mesh-tensorflow==0.1.19

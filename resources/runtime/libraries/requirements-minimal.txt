@@ -8,7 +8,7 @@ matplotlib==3.4.2 # Python plotting package
 requests==2.25.1 # Python HTTP for Humans.
 urllib3==1.26.6 # HTTP library with thread-safe connection pooling, file post, and more.
 # requests can't use idna >3 yet
-idna==2.10 # Internationalized Domain Names in Applications (IDNA)
+idna==3.15 # Internationalized Domain Names in Applications (IDNA)
 pandas==1.2.5 # Powerful data structures for data analysis, time series, and statistics
 attrs==21.2.0 # Classes Without Boilerplate
 six==1.16.0 # Python 2 and 3 compatibility utilities

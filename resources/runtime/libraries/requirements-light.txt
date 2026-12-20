@@ -16,7 +16,7 @@ spacy==3.0.6 # Industrial-strength Natural Language Processing (NLP) with Python
 nltk==3.6.2 # Natural Language Toolkit
 fasttext==0.9.2 # fasttext Python bindings, a library for efficient learning of word representations and sentence classification.
 beautifulsoup4==4.9.3 # Beautiful Soup is a library that makes it easy to scrape information from web pages.
-soupsieve==2.2.1 # A modern CSS selector implementation for Beautiful Soup.
+soupsieve==4.0 # A modern CSS selector implementation for Beautiful Soup.
 
 # Images
 opencv-python-headless==4.5.1.48 # Wrapper package for OpenCV python bindings.

@@ -18,11 +18,16 @@ permissions:
   issues: write
   pull-requests: write
 
+concurrency:
+  group: issue-manager
+  cancel-in-progress: false
+
 jobs:
   issue-manager:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: khulnasoft/issue-manager@0.5.1
+      - uses: khulnasoft/issue-manager@2da4f35bd31011904197e9e376fca98b1a7aa6b9 # 0.5.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           config: |

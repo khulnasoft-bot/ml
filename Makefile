@@ -4,7 +4,7 @@
 ACT ?= act
 DOCKER_IMAGE ?= ml
 BUILD_ARGS ?= "--make"
-VERSION ?= "v1.0.0"
+VERSION ?= latest
 GITHUB_TOKEN ?= $(shell echo $GITHUB_TOKEN)
 PYTHON ?= python3
 

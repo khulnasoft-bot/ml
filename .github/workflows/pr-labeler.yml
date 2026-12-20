@@ -3,17 +3,27 @@ name: pr-labeler
 on:
   - pull_request_target
 
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: pr-labeler-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 jobs:
   pr-labeler:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/labeler@v2
+      - uses: actions/labeler@5f867a63be70efff62b767459b009290364495eb # v2
         with:
           repo-token: "${{ secrets.GITHUB_TOKEN }}"
           configuration-path: .github/pr-labeler-file-path.yml
           # workaround for problem: https://github.com/wesnoth/wesnoth/commit/958c82d0867568057caaf58356502ec8c87d8366
           sync-labels: true
-      - uses: TimonVS/pr-labeler-action@v4
+      - uses: TimonVS/pr-labeler-action@8b99f404a073744885d8021d1de4e40c6eaf38e2 # v4
         with:
           configuration-path: .github/pr-labeler-branch-name.yml
         env:

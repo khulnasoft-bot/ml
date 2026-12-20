@@ -118,7 +118,7 @@ line_profiler==3.2.6
 lmdb==1.2.1
 luigi==3.6.0
 lxml==4.6.3
-Markdown==3.3.4
+Markdown==3.8.1
 MarkupSafe==2.0.0
 marshmallow==3.11.1
 matplotlib==3.4.2

@@ -2,10 +2,12 @@
 
 We plan to do a full workspace image update (all libraries and tools) about every three months. The full update involves quiet a bit of manual work as documented below:
 
+> **Note:** The root `Dockerfile` is generated from the per-stage files in `docker/stages/` (`00-base` … `05-final`). Edit the stage file for the section you are changing, then regenerate with `make dockerfile` (also runs automatically via `build.py`). Do not edit the root `Dockerfile` directly.
+
 1. Refactor incubation zone:
 
    - Move ubuntu packages to basics or gui-tools section.
-   - Move python libraries to requirement files in `resources/libraries`.
+   - Move python libraries to requirement files in `resources/runtime/libraries`.
    - Refactor other installs.
 
 2. Update core (process) tools and interpreters:
@@ -59,9 +61,9 @@ We plan to do a full workspace image update (all libraries and tools) about ever
 7. Update `minimmal` and `light` flavor Python libraries:
 
    - Update requirement files using [piprot](https://github.com/sesh/piprot), [pur](https://github.com/alanhamlett/pip-update-requirements), or [pip-upgrader](https://github.com/simion/pip-upgrader):
-     - `piprot ./resources/libraries/requirements-minimal.txt`
-     - `piprot ./resources/libraries/requirements-light.txt`
-     - [pur](https://github.com/alanhamlett/pip-update-requirements) example: `pur -i -r ./resources/libraries/requirements-minimal.txt`
+     - `piprot ./resources/runtime/libraries/requirements-minimal.txt`
+     - `piprot ./resources/runtime/libraries/requirements-light.txt`
+     - [pur](https://github.com/alanhamlett/pip-update-requirements) example: `pur -i -r ./resources/runtime/libraries/requirements-minimal.txt`
 
 8. Build and test `minimal` flavor:
 
@@ -102,7 +104,7 @@ We plan to do a full workspace image update (all libraries and tools) about ever
     - Run from inside workspace: `python /resources/tests/test-code-execution.py`
     - Update reports and licenses in Git repo
     - Check if tutorials are still working in `/workspace/tutorials`
-    - Scan workspace image with [docker scan](https://docs.docker.com/engine/scan/): `docker scan --accept license --dependency-tree --file Dockerfile ml-workspace`. Fix or prevent high- or critical-severity vulnerabilities. Update report in `resources/reports/docker-snyk-scan.txt`.
+    - Scan workspace image with [docker scan](https://docs.docker.com/engine/scan/): `docker scan --accept license --dependency-tree --file Dockerfile ml`. Fix or prevent high- or critical-severity vulnerabilities. Update report in `resources/reports/docker-snyk-scan.txt`.
 
 11. Update, build and test `gpu` flavor:
 

@@ -1,13 +1,13 @@
 version: '3.2'
 
 services:
-  ml-workspace:
-    image: khulnasoft/ml-workspace-minimal
+  ml:
+    image: khulnasoft/ml-minimal
     restart: always
     volumes:
-      - ml-workspace:/workspace
+      - ml:/workspace
     ports:
       - 8080:8080
 
 volumes:
-  ml-workspace:
+  ml:

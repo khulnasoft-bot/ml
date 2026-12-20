@@ -1,5 +1,5 @@
 <h1 align="center">
-    <a href="https://github.com/khulnasoft/ml" title="KhulnaSoft ML">
+    <a href="https://github.com/khulnasoft/ml" title="ML Workspace Home">
     <img width=50% alt="" src="https://github.com/khulnasoft/ml/raw/main/docs/images/ml-workspace-logo.png"> </a>
     <br>
 </h1>
@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-<a href="https://hub.docker.com/r/khulnasoft/ml-workspace-gpu" title="Docker Image Version"><img src="https://images.microbadger.com/badges/version/khulnasoft/ml-workspace-gpu.svg"></a>
-<a href="https://hub.docker.com/r/khulnasoft/ml-workspace-gpu" title="Docker Image Metadata"><img src="https://images.microbadger.com/badges/image/khulnasoft/ml-workspace-gpu.svg"></a>
-<a href="https://hub.docker.com/r/khulnasoft/ml-workspace-gpu" title="Docker Pulls"><img src="https://img.shields.io/docker/pulls/khulnasoft/ml-workspace-gpu.svg"></a>
+<a href="https://hub.docker.com/r/khulnasoft/ml-gpu" title="Docker Image Version"><img src="https://images.microbadger.com/badges/version/khulnasoft/ml-gpu.svg"></a>
+<a href="https://hub.docker.com/r/khulnasoft/ml-gpu" title="Docker Image Metadata"><img src="https://images.microbadger.com/badges/image/khulnasoft/ml-gpu.svg"></a>
+<a href="https://hub.docker.com/r/khulnasoft/ml-gpu" title="Docker Pulls"><img src="https://img.shields.io/docker/pulls/khulnasoft/ml-gpu.svg"></a>
     <a href="https://github.com/khulnasoft/ml/blob/main/LICENSE" title="ML Workspace License"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg"></a>
-    <a href="https://gitter.im/khulnasoft/ml-workspace" title="Chat on Gitter"><img src="https://badges.gitter.im/khulnasoft/ml-workspace.svg"></a>
+    <a href="https://gitter.im/khulnasoft/ml" title="Chat on Gitter"><img src="https://badges.gitter.im/khulnasoft/ml.svg"></a>
     <a href="https://twitter.com/khulnasoft" title="KhulnaSoft DevOps on Twitter"><img src="https://img.shields.io/twitter/follow/khulnasoft.svg?style=social"></a>
 </p>
 

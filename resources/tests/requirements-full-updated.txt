@@ -219,7 +219,7 @@ theano==1.0.5
 thinc==8.0.3
 tinydb==4.4.0
 tokenizers==0.10.2
-torch==2.8.0
+torch==2.13.0
 torch-geometric==1.7.0
 torchsummary==1.5.1
 torchvision==0.9.1

@@ -59,7 +59,7 @@ pytest==6.2.4 # pytest: simple powerful testing with Python
 autopep8==1.5.7 # A tool that automatically formats Python code to conform to the PEP 8 style guide
 flake8==3.9.2 # The modular source code checker: pep8, pyflakes and co
 black==21.6b0 # The uncompromising code formatter.
-pylint==2.8.3 # python code static checker
+pylint==4.0.9 # python code static checker
 pycodestyle==2.7.0 # Python style guide checker
 pydocstyle==6.1.1 # Python docstring style checker
 mock==4.0.3 # Rolling backport of unittest.mock for all Pythons

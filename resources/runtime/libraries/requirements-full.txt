@@ -90,7 +90,7 @@ joblib==1.0.1
 jsonpickle==2.0.0
 jupyter-packaging==0.10.3
 jupyterlab-widgets==1.0.0
-kafka-python==2.0.2
+kafka-python==2.3.2
 kaggle==1.5.12
 keract==4.5.0
 keras==2.4.3

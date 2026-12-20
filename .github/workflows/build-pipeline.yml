@@ -15,6 +15,7 @@ on:
   push:
     branches:
       - main
+      - develop
 
 env:
   BUILD_ARGS: ${{ github.event.inputs.build_args || secrets.BUILD_ARGS }}
@@ -35,6 +36,8 @@ jobs:
           cache: 'pip'
       - name: install-build-requirements
         run: pip install -r build_requirements.txt
+      - name: regenerate-dockerfile
+        run: make dockerfile
       - name: run-lint
         run: ruff check .
       - name: run-build-scripts

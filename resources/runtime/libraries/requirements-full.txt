@@ -109,7 +109,7 @@ leather==0.3.3
 librosa==0.8.1
 lifelines==0.26.0
 lightfm==1.16
-lightgbm==3.2.1
+lightgbm==4.7.0
 lime==0.2.0.1
 line_profiler==3.3.0
 lmdb==1.2.1

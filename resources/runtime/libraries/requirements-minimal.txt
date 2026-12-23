@@ -3,7 +3,7 @@
 ## Basics
 # numpy Installed via conda
 Cython==0.29.23 # The Cython compiler for writing C extensions for the Python language.
-tqdm==4.61.1 # Fast, Extensible Progress Meter
+tqdm==4.66.3 # Fast, Extensible Progress Meter
 matplotlib==3.4.2 # Python plotting package
 requests==2.25.1 # Python HTTP for Humans.
 urllib3==1.26.6 # HTTP library with thread-safe connection pooling, file post, and more.

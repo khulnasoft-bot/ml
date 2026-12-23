@@ -20,7 +20,7 @@ soupsieve==2.2.1 # A modern CSS selector implementation for Beautiful Soup.
 
 # Images
 opencv-python-headless==4.5.1.48 # Wrapper package for OpenCV python bindings.
-opencv-python==4.5.1.48 # Wrapper package for OpenCV python bindings.
+opencv-python==4.8.1.78 # Wrapper package for OpenCV python bindings.
 scikit-image==0.18.1 # Image processing routines for SciPy - version 0.14.1 is not compatible with numpy 16
 
 ## Jupyter

@@ -7,6 +7,9 @@ BUILD_ARGS ?= "--make"
 VERSION ?= latest
 GITHUB_TOKEN ?= $(shell echo $GITHUB_TOKEN)
 PYTHON ?= python3
+# Prefer the pip user-site ruff (installed by `make setup`, matches CI pin)
+# over any standalone ruff earlier on PATH
+RUFF ?= $(or $(firstword $(wildcard $(HOME)/Library/Python/*/bin/ruff $(HOME)/.local/bin/ruff)),ruff)
 
 # Project paths
 BUILD_DIR := build
@@ -38,12 +41,12 @@ setup:
 
 # Formatting and Linting
 format:
-	ruff format .
-	ruff check --fix .
+	$(RUFF) format .
+	$(RUFF) check --fix .
 
 lint:
-	ruff check .
-	ruff format --check .
+	$(RUFF) check .
+	$(RUFF) format --check .
 
 # Testing (runs integration tests using build.py to manage container lifecycle)
 test:
